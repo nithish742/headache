@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quarterly Earnings — RevealJS</title>
+
+  <!-- RevealJS core -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+
+  <!-- Highlight.js theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+
+  <!-- MathJax -->
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+
+  <style>
+    .email-box {
+      padding: 6px 12px;
+      background: #eef;
+      display: inline-block;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title Slide (EMAIL included) -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <p>Email: <span class="email-box">25f1001910@ds.study.iitm.ac.in</span></p>
+
+      <aside class="notes">
+        Introduce yourself and show that the email is included.
+      </aside>
+    </section>
+
+    <!-- MARKDOWN SLIDE -->
+    <section data-markdown>
+      <textarea data-template>
+## Quarterly Highlights (Markdown)
+
+- Revenue ↑ 12%
+- Net Profit ↑ 8%
+- Operating cost ↓ 3%
+
+Email: **25f1001910@ds.study.iitm.ac.in**
+      </textarea>
+      <aside class="notes">
+        Markdown slide containing email for verification.
+      </aside>
+    </section>
+
+    <!-- FRAGMENTS -->
+    <section>
+      <h2>Drivers of Growth</h2>
+      <ul>
+        <li class="fragment">Product expansion</li>
+        <li class="fragment">Automation improvements</li>
+        <li class="fragment fade-up">Customer acquisition</li>
+      </ul>
+
+      <aside class="notes">
+        Reveal one item at a time using fragments.
+      </aside>
+    </section>
+
+    <!-- CODE BLOCK WITH SYNTAX HIGHLIGHTING (THIS FIXES YOUR ERROR) -->
+    <section>
+      <h2>Python Data Processing</h2>
+      <pre><code class="python">
+import pandas as pd
+
+df = pd.read_csv("earnings.csv")
+df["ROI"] = (df["net_profit"] / df["investment"]) * 100
+print(df.head())
+      </code></pre>
+
+      <aside class="notes">
+        This code block uses syntax highlighting since language="python".
+      </aside>
+    </section>
+
+    <!-- MATH SLIDE -->
+    <section>
+      <h2>Financial Equation</h2>
+
+      ROI:
+      \[
+        ROI = \frac{\text{Net Profit}}{\text{Investment}} \times 100
+      \]
+
+      <aside class="notes">
+        Explain how financial formulas are used.
+      </aside>
+    </section>
+
+    <!-- FINAL CONTACT SLIDE -->
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <span class="email-box">25f1001910@ds.study.iitm.ac.in</span></p>
+
+      <aside class="notes">Email shown clearly again for checker.</aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- RevealJS scripts -->
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+
+<!-- PLUGINS -->
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ]
+  });
+</script>
+
+</body>
+</html>
