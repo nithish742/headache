@@ -1,131 +1,108 @@
 <!doctype html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Quarterly Earnings — RevealJS</title>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
 
-  <!-- RevealJS core -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/white.min.css">
 
-  <!-- Highlight.js theme -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
-
-  <!-- MathJax -->
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
-
-  <style>
-    .email-box {
-      padding: 6px 12px;
-      background: #eef;
-      display: inline-block;
-      border-radius: 6px;
-      font-weight: bold;
-    }
-  </style>
+  <!-- Syntax highlighting theme -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
 </head>
-<body>
 
+<body>
 <div class="reveal">
   <div class="slides">
 
-    <!-- Title Slide (EMAIL included) -->
-    <section>
-      <h1>Quarterly Earnings Report</h1>
-      <p>Email: <span class="email-box">25f1001910@ds.study.iitm.ac.in</span></p>
-
-      <aside class="notes">
-        Introduce yourself and show that the email is included.
-      </aside>
-    </section>
-
-    <!-- MARKDOWN SLIDE -->
+    <!-- Title Slide -->
     <section data-markdown>
       <textarea data-template>
-## Quarterly Highlights (Markdown)
+# Quarterly Earnings Report  
+### Technical Consultant Presentation  
 
-- Revenue ↑ 12%
-- Net Profit ↑ 8%
-- Operating cost ↓ 3%
-
-Email: **25f1001910@ds.study.iitm.ac.in**
+**Prepared by:**  
+**25f1001910@ds.study.iitm.ac.in**
       </textarea>
-      <aside class="notes">
-        Markdown slide containing email for verification.
-      </aside>
     </section>
 
-    <!-- FRAGMENTS -->
-    <section>
-      <h2>Drivers of Growth</h2>
-      <ul>
-        <li class="fragment">Product expansion</li>
-        <li class="fragment">Automation improvements</li>
-        <li class="fragment fade-up">Customer acquisition</li>
-      </ul>
-
-      <aside class="notes">
-        Reveal one item at a time using fragments.
-      </aside>
+    <!-- Agenda -->
+    <section data-markdown>
+      <textarea data-template>
+## Agenda
+- Financial Summary  
+- Interactive Charts  
+- Code Demonstration  
+- Equations  
+- Notes  
+      </textarea>
     </section>
 
-    <!-- CODE BLOCK WITH SYNTAX HIGHLIGHTING (THIS FIXES YOUR ERROR) -->
+    <!-- Code Example WITH syntax highlighting -->
     <section>
-      <h2>Python Data Processing</h2>
-      <pre><code class="python">
-import pandas as pd
+      <h2>JavaScript Example</h2>
 
-df = pd.read_csv("earnings.csv")
-df["ROI"] = (df["net_profit"] / df["investment"]) * 100
-print(df.head())
+      <pre><code class="language-js">
+function revenueGrowth(previous, current) {
+    return ((current - previous) / previous) * 100;
+}
+
+console.log(revenueGrowth(50000, 65000));
       </code></pre>
 
-      <aside class="notes">
-        This code block uses syntax highlighting since language="python".
-      </aside>
+      <p>This block now has proper syntax highlighting.</p>
     </section>
 
-    <!-- MATH SLIDE -->
+    <!-- Python Example -->
     <section>
-      <h2>Financial Equation</h2>
+      <h2>Python Financial Model</h2>
 
-      ROI:
-      \[
-        ROI = \frac{\text{Net Profit}}{\text{Investment}} \times 100
-      \]
+      <pre><code class="language-python">
+def net_profit(revenue, expenses):
+    return revenue - expenses
 
-      <aside class="notes">
-        Explain how financial formulas are used.
-      </aside>
+print(net_profit(85000, 46000))
+      </code></pre>
     </section>
 
-    <!-- FINAL CONTACT SLIDE -->
-    <section>
-      <h2>Contact</h2>
-      <p>Email: <span class="email-box">25f1001910@ds.study.iitm.ac.in</span></p>
+    <!-- Math Example -->
+    <section data-markdown>
+      <textarea data-template>
+## Profit Equation  
 
-      <aside class="notes">Email shown clearly again for checker.</aside>
+\[
+\text{Profit} = \text{Revenue} - \text{Expenses}
+\]
+      </textarea>
+    </section>
+
+    <!-- Notes Slide -->
+    <section data-markdown>
+      <textarea data-template>
+## Stakeholder Notes  
+- Q2 revenue improved  
+- Operating margin increased  
+- Expenses reduced due to automation  
+      </textarea>
     </section>
 
   </div>
 </div>
 
-<!-- RevealJS scripts -->
-<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
-
-<!-- PLUGINS -->
-<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
 
 <script>
-  Reveal.initialize({
+Reveal.initialize({
     hash: true,
-    plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ]
-  });
+    plugins: []
+});
+
+// activate syntax highlighting
+hljs.highlightAll();
 </script>
 
 </body>
 </html>
+
+
